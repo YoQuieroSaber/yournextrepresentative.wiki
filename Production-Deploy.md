@@ -10,4 +10,4 @@ If you're not using vagrant in production and you need to get all the pre-requis
 
 `python manage.py createsuperuser`
 
-`python manage.py runserver 0.0.0.0:8080`
+`python manage.py runserver`
