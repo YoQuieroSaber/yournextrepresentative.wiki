@@ -12,3 +12,5 @@ One you run the makemessages, you will find a file named locale/es_AR/django.po 
 
 Once you're finished, run
     django-admin.py compilemessages
+
+Full details can be found in the official Django docs: https://docs.djangoproject.com/en/1.7/topics/i18n/translation/
