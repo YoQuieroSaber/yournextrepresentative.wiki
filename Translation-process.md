@@ -1,5 +1,3 @@
-Note: by the time an actual human reads this, this should be unnecesary, but I'm documenting the process here.
-
 To translate mark strings with the `{%trans "string" %}` tag or the `{%blocktrans} string '{{var}}' {%endblocktrans}` formats in HTML or the `_("string")` in Python.
 
 Then run 
@@ -12,3 +10,5 @@ Make sure all the files have a recognizable encoding in the header or you will g
 
 One you run the makemessages, you will find a file named locale/es_AR/django.po and you can start adding translated strings in that file there.
 
+Once you're finished, run
+    django-admin.py compilemessages
