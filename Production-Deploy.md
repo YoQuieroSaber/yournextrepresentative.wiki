@@ -1,13 +1,45 @@
 If you're not using vagrant in production and you need to get all the pre-requisites installed for YourNextMP in a newly configured VPS, these are the commands you should run:
 
-`apt-get install postgresql postgresql-server-dev-9.4 libffi-dev python-dev libffi-dev libssl-dev libxml2-dev libxslt1-dev ruby`
+Environment installation
 
-`gem install sass`
+`sudo apt-get update`
 
-`pip install -r requirements.txt `
+`sudo apt-get install git python-pip postgresql-server-dev-all  postgresql libffi-dev python-dev libffi-dev libssl-dev libxml2-dev libxslt1-dev ruby`
+
+`sudo gem install sass -v 3.2.19`
+
+`mkdir ynr-venv`
+
+`cd ynr-venv`
+
+`mkvirtualenv --python=/usr/bin/python2.7 ynr-venv`
+
+`setvirtualenvproject`
+
+`git clone https://github.com/mysociety/yournextrepresentative.git`
+
+`git submodule update --init`
+
+Copy the example configuration file to conf/general.yml:
+`cp yournextrepresentative/conf/general.yml-example yournextrepresentative/conf/general.yml`
+
+Edit yournextrepresentative/conf/general.yml to fill in details of the PopIt instance you're using.
+
+`cd yournextrepresentative`
+
+`pip install -r requirements.txt`
 
 `python manage.py migrate`
 
 `python manage.py createsuperuser`
 
+Optionally, regenerate your messages (needed for new translations)
+./manage.py compilemessages
+
+If there's any error in css or missing images, try this:
+`./manage.py collectstatic`
+
+Run the server:
 `python manage.py runserver`
+
+Access: http://localhost:8000
