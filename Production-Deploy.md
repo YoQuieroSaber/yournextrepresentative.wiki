@@ -16,7 +16,7 @@ Environment installation
 
 `setvirtualenvproject`
 
-`git clone https://github.com/mysociety/yournextrepresentative.git`
+`git clone https://github.com/yoquierosaber/yournextrepresentative.git`
 
 `git submodule update --init`
 
@@ -43,3 +43,22 @@ Run the server:
 `python manage.py runserver`
 
 Access: http://localhost:8000
+
+# Configure Popit
+http://popit.poplus.org/docs/install/
+
+Create a user
+Create a new instance
+Get your API key
+
+Change general.yml to point to your instance and API key
+
+# Initialize ynr
+ ./manage.py ar_elections_2015_create_
+ ./manage.py ar_elections_2015_create_popit_posts
+ ./manage.py ar_elections_2015_import_candidates_csv
+
+# Run ynr
+./manage.py runserver
+
+
