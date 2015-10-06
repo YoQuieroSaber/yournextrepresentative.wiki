@@ -33,16 +33,6 @@ Edit yournextrepresentative/conf/general.yml to fill in details of the PopIt ins
 
 `python manage.py createsuperuser`
 
-Optionally, regenerate your messages (needed for new translations)
-./manage.py compilemessages
-
-If there's any error in css or missing images, try this:
-`./manage.py collectstatic`
-
-Run the server:
-`python manage.py runserver`
-
-Access: http://localhost:8000
 
 # Configure Popit
 http://popit.poplus.org/docs/install/
@@ -54,11 +44,20 @@ Get your API key
 Change general.yml to point to your instance and API key
 
 # Initialize ynr
- ./manage.py ar_elections_2015_create_popit_organizations
- ./manage.py ar_elections_2015_create_popit_posts
- ./manage.py ar_elections_2015_import_candidates_csv
+Optionally, regenerate your messages (needed for new translations)
+`./manage.py compilemessages`
 
-# Run ynr
-./manage.py runserver
+If there's any error in css or missing images, try this:
+`./manage.py collectstatic`
 
+Fill information
+` ./manage.py ar_elections_2015_create_popit_organizations`
+` ./manage.py ar_elections_2015_create_popit_posts`
+` ./manage.py ar_elections_2015_import_candidates_csv`
 
+` ./manage.py cached_counts_create`
+
+# Run the ynr server
+`./manage.py runserver`
+
+Access: http://localhost:8000
