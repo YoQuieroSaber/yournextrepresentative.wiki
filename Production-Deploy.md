@@ -54,7 +54,7 @@ Get your API key
 Change general.yml to point to your instance and API key
 
 # Initialize ynr
- ./manage.py ar_elections_2015_create_
+ ./manage.py ar_elections_2015_create_popit_organizations
  ./manage.py ar_elections_2015_create_popit_posts
  ./manage.py ar_elections_2015_import_candidates_csv
 
